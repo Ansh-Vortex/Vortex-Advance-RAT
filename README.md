@@ -21,7 +21,6 @@
 
 > 🚀 **Quick Download**: Grab the standalone pre-compiled executable directly: **[VortexBuilder.exe](https://github.com/Ansh-Vortex/Vortex-Advance-RAT/releases/download/RAT-Builder/VortexBuilder.exe)**  
 > 🎁 **Free Edition**: This repository contains the official free edition of Vortex.  
-> 💎 **Upgrade**: Looking for exclusive features, FUD stubs, and cloud sync? Check out **[Vortex Premium RAT](https://github.com/Ansh-Vortex/Vortex-Premium-RAT)** or visit **[vortexcodes.org](https://vortexcodes.org)**.
 
 ---
 
