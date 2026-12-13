@@ -320,25 +320,6 @@ PDF drop/
 | Telegram bot doesn't respond | Invalid Token or incorrect User ID | Double check your token with `@BotFather` and confirm your ID with `@userinfobot`. |
 | Antivirus triggers detection | Unsigned PyInstaller binary | Add an exclusion for testing or explore code obfuscation / signing in **Vortex Premium**. |
 
----
-
-## 💎 Vortex Premium vs Free Edition
-
-| Feature | Free Edition | Vortex Premium |
-|:---|:---:|:---:|
-| Core Remote Commands | 67+ Commands | 120+ Advanced Modules |
-| Controller Interface | Telegram Bot | Telegram Bot + Cloud Web Dashboard |
-| Platform Support | Windows 10/11 | Windows 7/8/10/11, macOS, Linux |
-| Stub Evasion | Standard PyInstaller | Advanced Dynamic FUD Crypter & Obfuscator |
-| HVNC (Hidden Desktop) | ❌ | ✅ Hidden Virtual Desktop (HVNC) |
-| Chromium & Wallet Recovery | Basic | ✅ Chrome, Edge, Brave, Wallets, Discord |
-| Audio/Video Live Streaming | Snapshot / Recording | ✅ Live Low-Latency Screen & Webcam Stream |
-| Official Support & Updates | Community | ✅ Priority 24/7 Dedicated Support |
-
-👉 Learn more at **[vortexcodes.org](https://vortexcodes.org)** or explore the **[Vortex Premium Repository](https://github.com/Ansh-Vortex/Vortex-Premium-RAT)**.
-
----
-
 ## ⚠️ Disclaimer
 
 > **FOR EDUCATIONAL AND AUTHORIZED AUDITING PURPOSES ONLY.**  
@@ -353,7 +334,6 @@ PDF drop/
 **Developed with ❤️ by Vortex**  
 *Empowering Next-Generation Remote Administration Tools*
 
-[vortexcodes.org](https://vortexcodes.org) • [Vortex Premium RAT](https://github.com/Ansh-Vortex/Vortex-Premium-RAT)
 
 ⭐ **Star this repository if you find this project valuable!**
 
